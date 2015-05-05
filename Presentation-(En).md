@@ -18,3 +18,19 @@ There's no need in introducing Facebook, famous social network claiming more tha
 
 Since its public opening in 2006, the issue of Facebook's accessibility for visually impaired people has been raised several times.
 
+In particular, the study lead by Rakesh Babu from the University of Wisconsin-Milwaukee (1) is to be noticed, study in which several visually impaired users where requested to accomplish various tasks on the social network. His study conclued that while Facebook is indeed "accessible" for some users with very strong skill when it comes to web browsing with screen reader, the learning curve is tougher than for the majority of websites, thus discouraging most of the less experimented users.
+
+Also according to Rakesh Babu's study, the main gap encountered by visually impaired users would be the profusion of informations displayed simultaneously on screen, making one page structure more complex to memorize, then lowering browsing speed. Another issue would be the quantity of dynamic elements in the interface.
+
+Yet, this study does not take into account the accessibilty of Facebook mobile-app, which is now widely used by visually impaired people. Thank to its more sober design, and the latest pushes in mobile accessibilty, Facebook mobile-app is far more accessible than its desktop version.
+
+A spoken interface
+
+Description
+
+The main idea in this project is to make the interface more tree-shaped.
+
+Indeed, following discussions with the team behind www.sport-handicap-aquitaine.org , which has had some deep though about web accessibility, an interface offering more pages, with fewer choices on each of theeses pages is more accessible than one offering lots of choices on few pages. Obviously, this conclusion can only be true if the pages are linked to each others in well designed categories.
+
+Facebook main page allow a user to access a great number of fonctionalities. JarvisBook should then order theese fonctionalities in tree-shaped categories.
+
