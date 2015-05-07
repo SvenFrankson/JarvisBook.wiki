@@ -34,3 +34,6 @@ Indeed, following discussions with the team behind www.sport-handicap-aquitaine.
 
 Facebook main page allow a user to access a great number of fonctionalities. JarvisBook should then order theese fonctionalities in tree-shaped categories.
 
+However, it should be noticed that while a tree-shaped interface might be easier to use for new users, the fact it has to be runned through to get from top to bottom can make browsing slower for an experiment user needing to go to a known location in the application. Hence, a second guideline in the project would be to add as many shortcuts as possible, allowing advanced users to go straight to a queried location.
+
+Last, JarvisBook aims at giving a new interface for Facebook, without deleting the existing one. JarvisBook will allow the user to browse the website easily, without hiding the existing one, then allowing user to take back full control on classic interface if needed.
