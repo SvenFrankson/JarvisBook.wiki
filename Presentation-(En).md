@@ -1,10 +1,9 @@
-JarvisBook
+#JarvisBook
+##Spoken interface for Facebook
 
-Spoken interface for Facebook
+##Context
 
-Context
-
-Web Accessibility
+###Web Accessibility
 
 Web accessibility clusters all issues faced by some categories of users when trying to browse a website. While web accessibility was at first mostly focused on visually impaired people, it's now a wider topic, including the need to put web ressources available for people with low skill when it comes to using a computer, or browsing web from non-desktop device (tablet, phone...).
 
@@ -12,7 +11,7 @@ World Wide Web Consortium set guidelines which are to be followed when developin
 
 Most of theese accessbility guidelines are a stronger way of expressing "good coding practice". Hence, we see a strong correlation between a website's accessibility and its source code quality.
 
-Facebook case
+###Facebook case
 
 There's no need in introducing Facebook, famous social network claiming more than 1 bilion users.
 
@@ -24,9 +23,9 @@ Also according to Rakesh Babu's study, the main gap encountered by visually impa
 
 Yet, this study does not take into account the accessibilty of Facebook mobile-app, which is now widely used by visually impaired people. Thank to its more sober design, and the latest pushes in mobile accessibilty, Facebook mobile-app is far more accessible than its desktop version.
 
-A spoken interface
+##A spoken interface
 
-Description
+###Description
 
 The main idea in this project is to make the interface more tree-shaped.
 
@@ -38,4 +37,23 @@ However, it should be noticed that while a tree-shaped interface might be easier
 
 Last, JarvisBook aims at giving a new interface for Facebook, without deleting the existing one. JarvisBook will allow the user to browse the website easily, without hiding the existing one, then allowing user to take back full control on classic interface if needed.
 
-(Translation in progress)
+###Technical means
+
+Current prototype is developped in C#. .NET framework offers a fairly good speech syntesis through the System.Speech.Synthesis library, and an acceptable way for getting DOM with System.Windows.Forms library.
+
+While it has been enough for a showable prototype, it's obviously not the right way to reech our expectations. Indeed, as it fully relies on Facebook front-end source code, it's hardly maintenable.
+
+Current work focuses on finding more elegant ways of implementing the solution, using Facebook API could be a good option.
+
+###Human means
+
+GIHP Aquitaine, where I'm currently serving as civilian volunteer, is strong of 30 years of experience in working in the field of physical disability, especially concerning visual impairment.
+
+GIHP has a departement dedicated to accessibility tools (Epatech (2)), ergotherapists specialised in training for using theese tools, and more generally a wide base of potential users from any level of skill using computers, whom testimonies have already been very useful for this project.
+
+## Sources
+
+1. http://pubs.sciepub.com/ajis/2/2/2/
+2. http://www.gihp-aquitaine.fr/E.P.A.TECH.html
+3. http://www.service-civique.gouv.fr/
+4. http://www.gihp-aquitaine.fr/
