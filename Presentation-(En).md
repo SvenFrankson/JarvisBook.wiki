@@ -1,9 +1,9 @@
-#JarvisBook
-##Spoken interface for Facebook
+# JarvisBook
+## Spoken interface for Facebook
 
-##Context
+## Context
 
-###Web Accessibility
+### Web Accessibility
 
 Web accessibility clusters all issues faced by some categories of users when trying to browse a website. While web accessibility was at first mostly focused on visually impaired people, it's now a wider topic, including the need to put web ressources available for people with low skill when it comes to using a computer, or browsing web from non-desktop device (tablet, phone...).
 
